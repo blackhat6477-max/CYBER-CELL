@@ -1,0 +1,4 @@
+telebot
+tzdata
+requests
+python-telegram-bot
